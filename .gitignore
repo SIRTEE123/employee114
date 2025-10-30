@@ -1,0 +1,34 @@
+# ----------------------------------------------------
+# 1. DEPENDENCIES / FOLDER ที่ถูกสร้างโดย Package Manager
+# ----------------------------------------------------
+/node_modules
+/vendor
+/npm-debug.log
+/yarn-error.log
+
+# ----------------------------------------------------
+# 2. BUILD FOLDER (Files ที่สร้างจาก Vue/Webpack/Vite)
+# ----------------------------------------------------
+/dist
+/build
+/out
+
+# ----------------------------------------------------
+# 3. ENVIRONMENT SECRETS (สำคัญมากสำหรับ Production)
+# ----------------------------------------------------
+# ไฟล์ที่เก็บข้อมูลลับ เช่น API Keys หรือ Database Connection String
+.env
+.env.*.local
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+
+# ----------------------------------------------------
+# 4. OPERATING SYSTEM & EDITOR FILES
+# ----------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*~
+# Vim/NeoVim swap files
+.*.swp

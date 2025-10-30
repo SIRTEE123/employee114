@@ -1,0 +1,15 @@
+const express = require('express');
+const cors = require('cors');
+const app = express();
+
+const db = require('./db'); // เชื่อมต่อฐานข้อมูล
+const employeeRoutes = require('./routes/employees');
+
+app.use(cors());
+app.use(express.json());
+app.use('/employees', employeeRoutes);
+
+const PORT = process.env.PORT || 3000; // ใช้พอร์ตจาก environment หรือ 3000
+app.listen(PORT, () => {
+  console.log(`Server is running on port ${PORT}`);
+});
